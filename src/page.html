@@ -87,6 +87,25 @@
       </div>
     </div>
 
+    <section class="section promo-video" id="video" aria-labelledby="video-title">
+      <div class="wrap video-grid">
+        <div class="video-copy">
+          <p class="eyebrow">{{videoEyebrow}}</p>
+          <h2 id="video-title">{{videoTitle}}</h2>
+          <p class="lead-sm">{{videoBody}}</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://www.youtube.com/watch?v=onb9Dz8GJaE" target="_blank" rel="noopener noreferrer">{{videoCta}}
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="visually-hidden">{{freeNewTab}}</span></a>
+          </div>
+        </div>
+        <a class="video-card" href="https://www.youtube.com/watch?v=onb9Dz8GJaE" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <img src="/assets/promo-video-640.webp" srcset="/assets/promo-video-640.webp 640w, /assets/promo-video-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 620px" width="1280" height="720" loading="lazy" decoding="async" alt="{{videoAlt}}">
+          <span class="video-play"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="video-length">{{videoLength}}</span>
+        </a>
+      </div>
+    </section>
+
     <section class="section cf-showcase" id="color-fusion" aria-labelledby="cf-title">
       <div class="wrap cf-grid">
         <div class="cf-copy">

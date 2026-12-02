@@ -2,6 +2,8 @@
 
 Official website repository for PegCanvas.
 
+**Watch the PegCanvas video (1:48):** https://www.youtube.com/watch?v=onb9Dz8GJaE — YouTube channel: https://www.youtube.com/@PegCanvas
+
 ## Deployment
 
 Deployments to Cloudflare Pages (`pegcanvas-site`) are automated via GitHub Actions on push to `main`.
@@ -16,7 +18,11 @@ The product owner supplied the PegCanvas logo, an illustrated panel concept and 
 
 ## Page structure (2026-10 redesign)
 
-Hero (split-panel interaction) → feature marquee → free designs → beta campaign → room-scene tabs → slogan band → how-it-works demo (color count, panel size, 3MF plates) → specs → wall preview → plan pricing → FAQ → launch notification. Pricing and plan rights follow `docs/PRICING_PLAN.md` in the private core repository; keep both in sync.
+Hero (split-panel interaction) → feature marquee → promo video → free designs → beta campaign → room-scene tabs → slogan band → how-it-works demo (color count, panel size, 3MF plates) → specs → wall preview → plan pricing → FAQ → launch notification. Pricing and plan rights follow `docs/PRICING_PLAN.md` in the private core repository; keep both in sync.
+
+## Promo video (2026-12-02)
+
+The `#video` section links to the first PegCanvas video on YouTube. It is a plain link with a self-hosted cover (`public/assets/promo-video-640/1280.webp`, made from the video's own cover: a drawn plain board on the left, a real photo of the printed Starry Night board on the right), so the page loads nothing from YouTube and the Content-Security-Policy is unchanged. Visitors only reach YouTube when they click.
 
 ## Homepage copy
 

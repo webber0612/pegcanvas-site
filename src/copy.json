@@ -231,7 +231,13 @@
     "cfNote1": "<strong>Print a color card first</strong>Print one card with the filaments you have, so the preview colors are accurate. Switch to a different set of filaments and you print a new card.",
     "cfNote2": "<strong>Prepare your picture</strong>Crop it to what you want to print and remove backgrounds you do not need. Adjust brightness and contrast if needed; the clearer the picture, the better the result.",
     "cfNote3": "<strong>Prints take longer</strong>Full color is built from many thin layers with filament changes on every layer, so it takes more time and more purge filament than single-color prints.",
-    "cfNote4": "<strong>Needs a multi-material printer</strong>For example, one with an AMS."
+    "cfNote4": "<strong>Needs a multi-material printer</strong>For example, one with an AMS.",
+    "videoEyebrow": "WATCH",
+    "videoTitle": "Is your wall missing something?",
+    "videoBody": "Under two minutes: your own picture on a pegboard, every panel sized and the whole thing shaped your way, printed at home.",
+    "videoCta": "Watch on YouTube",
+    "videoAlt": "Video cover: a plain grey pegboard on the left, a printed Starry Night pegboard photographed on a wall on the right",
+    "videoLength": "Video 1:48"
   },
   "zh": {
     "locale": "zh",
@@ -465,6 +471,12 @@
     "cfNote1": "<strong>先印色卡</strong>用你手上的耗材印一張色卡校正，預覽的顏色才會準；換一組耗材就要再印一張。",
     "cfNote2": "<strong>圖片先整理</strong>先裁成要印的範圍、去掉不需要的背景，必要時調整亮度和對比，畫面越清楚效果越好。",
     "cfNote3": "<strong>列印時間較長</strong>全彩是一層層薄層疊出來的，每層都要換料，列印時間和換料用掉的耗材都比單色多。",
-    "cfNote4": "<strong>需要多色列印設備</strong>例如裝了 AMS 的印表機。"
+    "cfNote4": "<strong>需要多色列印設備</strong>例如裝了 AMS 的印表機。",
+    "videoEyebrow": "影片",
+    "videoTitle": "這面牆，好像少了點什麼？",
+    "videoBody": "不到兩分鐘看完：把自己的圖片做成洞洞板，每塊板的大小、拼起來的形狀都自己決定，在家就能印出來。影片為英文，附字幕。",
+    "videoCta": "在 YouTube 觀看",
+    "videoAlt": "影片封面：左邊是單調的灰色洞洞板，右邊是印上星夜圖案的洞洞板實拍",
+    "videoLength": "影片 1:48"
   }
 }
